@@ -12,6 +12,6 @@ services:
       - key: DATABASE_URL
         sync: false
       - key: APP_NAME
-        value: Tasks API
+        value: API-Task-Eric-Jimenez
       - key: DEBUG
         value: "False"
