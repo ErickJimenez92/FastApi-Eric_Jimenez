@@ -16,6 +16,8 @@ app.include_router(tasks.router)
 def health_check():
     return {"status": "ok", "app": settings.app_name, "Url-Render": "https://fastapi-tasks-e21y.onrender.com", "Url-Repositorio": "https://github.com/ErickJimenez92/FastApi-Eric_Jimenez.git"}
 
-@app.get("/", tags=["Info"])
+@app.get("/info", tags=["Info"])
 def info():
-    return {"API DESARROLLADA POR": "Erick Jimenez"}
+    return {
+        "mensaje": "API desarrollada por Erick Jiménez"
+    }
